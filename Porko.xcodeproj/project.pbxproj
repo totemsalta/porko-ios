@@ -1,0 +1,449 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		053381D44B6325EA401573FE /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E289E7365FA826B91DCB8A9 /* AppModel.swift */; };
+		3ABAE622278479CAF20D410C /* PorkoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 155B1012E49958F607EAC1BD /* PorkoApp.swift */; };
+		2141C64027A8DD41D6455AA6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AADC847D39758B4912D26DD0 /* Assets.xcassets */; };
+		40503C9870AA10FBCBAFB788 /* Copy.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7243973D943F613ED6F695B /* Copy.swift */; };
+		A3BE01C0EDD3FD084D412918 /* Money.swift in Sources */ = {isa = PBXBuildFile; fileRef = 348BE14727869861C5F2B804 /* Money.swift */; };
+		539A771D185AC7AAA084282F /* PorkoDates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A24CA7218F315C7C1345694 /* PorkoDates.swift */; };
+		FAFE60226CF46D660B65ED23 /* Ranking.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81966E628585A8A83A42724A /* Ranking.swift */; };
+		54962CE89935361BAB9E28FE /* Slug.swift in Sources */ = {isa = PBXBuildFile; fileRef = 484FC4AF5602649681C78646 /* Slug.swift */; };
+		5ED041EAAD3462D50407A00A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFC0B4284E411442B6A11F8B /* Models.swift */; };
+		7ACF8670A287DB42ABB3DC87 /* LocalNotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E0FACAF673B1E20E9108883 /* LocalNotificationService.swift */; };
+		1FAB464E63BC3A8B75EBAFFE /* MercadoPagoPaymentService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82855B186B14382A627AC30F /* MercadoPagoPaymentService.swift */; };
+		83B52D30D5D8870424B14023 /* MockAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75D9FF9E40D8F15CF13BD6CA /* MockAuthService.swift */; };
+		29101523AF38DC810F6F8E06 /* MockPaymentService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4305CB2F99975000BEC71EA /* MockPaymentService.swift */; };
+		CD10ABDC599BB781186A03DE /* MockPorkoRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ED74142A2746E306AA3119E /* MockPorkoRepository.swift */; };
+		7D0EB7183B0C64AD5AB89D61 /* Protocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ACAF4C15A2022B318AD35F4 /* Protocols.swift */; };
+		10503E8A44FF532D8F86E1A1 /* WhatsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF6D6DAECBE773F8BE4837F /* WhatsApp.swift */; };
+		B2C70967003F88A4D2C348B6 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54A8B23CE3D884586A8A0D58 /* AuthViewModel.swift */; };
+		D85453FDAEFD8F1BAA2CB9F3 /* CreatePorkoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDCF676B104E30BBFA680ECD /* CreatePorkoViewModel.swift */; };
+		F24B084267BC2E5CEAADC627 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B657767E99160644ACF13F59 /* HomeViewModel.swift */; };
+		D1FC11BC26960CEB4EA83753 /* PayShareViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962F6FA8A70E826D4DAD760C /* PayShareViewModel.swift */; };
+		96E320376D5D78798B0DE9E9 /* PorkoDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD4753A8B24211F78C359F7D /* PorkoDetailViewModel.swift */; };
+		7A7BE51C2FDAB7D01DA156BF /* RankingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9A09CF76908ADE99C9C17AE /* RankingViewModel.swift */; };
+		238BC127329C7D85869B335F /* AuthFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 606C97FC149B5E632461D57D /* AuthFlowView.swift */; };
+		F375F1F068A13CAA2475E78B /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D15E32837D9D396F2C3F2B2 /* Components.swift */; };
+		AD5652DFB3E1B39695C30800 /* CreatePorkoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2242F18B04112713334765 /* CreatePorkoView.swift */; };
+		2D50FAB5ADBDCC75FA4B63B5 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B121F97BD0E65519D1F3BB6 /* HomeView.swift */; };
+		EABA3623B80CDC5D1E59BB9B /* LogoMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96F07FAC6A1CA9D2646A142 /* LogoMark.swift */; };
+		F5AE7F148BCF388DB3587226 /* PayShareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3553AF6BD18149BD8C181E8 /* PayShareView.swift */; };
+		0B3209CCCF3D49358E043483 /* PorkoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE2BC7DD6717617594383DB0 /* PorkoDetailView.swift */; };
+		D017227E19986A2EE638D123 /* RankingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41EE1E15B7D1856470A696D1 /* RankingView.swift */; };
+		C902A2BB9397FE28828F1C5D /* RemindersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C31139AF61F08158540E41A /* RemindersView.swift */; };
+		539B835A886A4B12DA2A2420 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E8E47316B68155AA341B41E /* RootView.swift */; };
+		8A703267A1B65E89D0346CD8 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 240181CC145EBE59ADC8C084 /* SplashView.swift */; };
+		D8D9DA1D1D69690199F61BC5 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D378319633A1E000AFD7BECD /* Theme.swift */; };
+		5253217AE88E6280A0D810A6 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0E8E94BAF8051F2BAD46BE5F /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		7E289E7365FA826B91DCB8A9 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		155B1012E49958F607EAC1BD /* PorkoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PorkoApp.swift; sourceTree = "<group>"; };
+		AADC847D39758B4912D26DD0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F7243973D943F613ED6F695B /* Copy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Copy.swift; sourceTree = "<group>"; };
+		348BE14727869861C5F2B804 /* Money.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Money.swift; sourceTree = "<group>"; };
+		1A24CA7218F315C7C1345694 /* PorkoDates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PorkoDates.swift; sourceTree = "<group>"; };
+		81966E628585A8A83A42724A /* Ranking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ranking.swift; sourceTree = "<group>"; };
+		484FC4AF5602649681C78646 /* Slug.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Slug.swift; sourceTree = "<group>"; };
+		FFC0B4284E411442B6A11F8B /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		0E0FACAF673B1E20E9108883 /* LocalNotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalNotificationService.swift; sourceTree = "<group>"; };
+		82855B186B14382A627AC30F /* MercadoPagoPaymentService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MercadoPagoPaymentService.swift; sourceTree = "<group>"; };
+		75D9FF9E40D8F15CF13BD6CA /* MockAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAuthService.swift; sourceTree = "<group>"; };
+		A4305CB2F99975000BEC71EA /* MockPaymentService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockPaymentService.swift; sourceTree = "<group>"; };
+		0ED74142A2746E306AA3119E /* MockPorkoRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockPorkoRepository.swift; sourceTree = "<group>"; };
+		3ACAF4C15A2022B318AD35F4 /* Protocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Protocols.swift; sourceTree = "<group>"; };
+		0BF6D6DAECBE773F8BE4837F /* WhatsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhatsApp.swift; sourceTree = "<group>"; };
+		54A8B23CE3D884586A8A0D58 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		BDCF676B104E30BBFA680ECD /* CreatePorkoViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatePorkoViewModel.swift; sourceTree = "<group>"; };
+		B657767E99160644ACF13F59 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		962F6FA8A70E826D4DAD760C /* PayShareViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PayShareViewModel.swift; sourceTree = "<group>"; };
+		AD4753A8B24211F78C359F7D /* PorkoDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PorkoDetailViewModel.swift; sourceTree = "<group>"; };
+		C9A09CF76908ADE99C9C17AE /* RankingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankingViewModel.swift; sourceTree = "<group>"; };
+		606C97FC149B5E632461D57D /* AuthFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthFlowView.swift; sourceTree = "<group>"; };
+		2D15E32837D9D396F2C3F2B2 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		6E2242F18B04112713334765 /* CreatePorkoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreatePorkoView.swift; sourceTree = "<group>"; };
+		6B121F97BD0E65519D1F3BB6 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A96F07FAC6A1CA9D2646A142 /* LogoMark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogoMark.swift; sourceTree = "<group>"; };
+		B3553AF6BD18149BD8C181E8 /* PayShareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PayShareView.swift; sourceTree = "<group>"; };
+		AE2BC7DD6717617594383DB0 /* PorkoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PorkoDetailView.swift; sourceTree = "<group>"; };
+		41EE1E15B7D1856470A696D1 /* RankingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankingView.swift; sourceTree = "<group>"; };
+		4C31139AF61F08158540E41A /* RemindersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemindersView.swift; sourceTree = "<group>"; };
+		4E8E47316B68155AA341B41E /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		240181CC145EBE59ADC8C084 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		D378319633A1E000AFD7BECD /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		8E2D9C7B09F3EBF96B864D04 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0E8E94BAF8051F2BAD46BE5F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F0E85FEBB9C389A50947E2CD /* Porko.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Porko.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CF5BDB0BEAFE176F9629192A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0231C4B654451192AB635916 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7E289E7365FA826B91DCB8A9 /* AppModel.swift */,
+				155B1012E49958F607EAC1BD /* PorkoApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9C41187E2B07D86EEBA27AD0 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				F7243973D943F613ED6F695B /* Copy.swift */,
+				348BE14727869861C5F2B804 /* Money.swift */,
+				1A24CA7218F315C7C1345694 /* PorkoDates.swift */,
+				81966E628585A8A83A42724A /* Ranking.swift */,
+				484FC4AF5602649681C78646 /* Slug.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		81107E47D2244C28A0F9286A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FFC0B4284E411442B6A11F8B /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C10C7B27F0B3B3693EFD36E9 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0E0FACAF673B1E20E9108883 /* LocalNotificationService.swift */,
+				82855B186B14382A627AC30F /* MercadoPagoPaymentService.swift */,
+				75D9FF9E40D8F15CF13BD6CA /* MockAuthService.swift */,
+				A4305CB2F99975000BEC71EA /* MockPaymentService.swift */,
+				0ED74142A2746E306AA3119E /* MockPorkoRepository.swift */,
+				3ACAF4C15A2022B318AD35F4 /* Protocols.swift */,
+				0BF6D6DAECBE773F8BE4837F /* WhatsApp.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		27603EC31BBF13E8A7CA4096 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				54A8B23CE3D884586A8A0D58 /* AuthViewModel.swift */,
+				BDCF676B104E30BBFA680ECD /* CreatePorkoViewModel.swift */,
+				B657767E99160644ACF13F59 /* HomeViewModel.swift */,
+				962F6FA8A70E826D4DAD760C /* PayShareViewModel.swift */,
+				AD4753A8B24211F78C359F7D /* PorkoDetailViewModel.swift */,
+				C9A09CF76908ADE99C9C17AE /* RankingViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		1EE6674375D4ACCAE0C684ED /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				606C97FC149B5E632461D57D /* AuthFlowView.swift */,
+				2D15E32837D9D396F2C3F2B2 /* Components.swift */,
+				6E2242F18B04112713334765 /* CreatePorkoView.swift */,
+				6B121F97BD0E65519D1F3BB6 /* HomeView.swift */,
+				A96F07FAC6A1CA9D2646A142 /* LogoMark.swift */,
+				B3553AF6BD18149BD8C181E8 /* PayShareView.swift */,
+				AE2BC7DD6717617594383DB0 /* PorkoDetailView.swift */,
+				41EE1E15B7D1856470A696D1 /* RankingView.swift */,
+				4C31139AF61F08158540E41A /* RemindersView.swift */,
+				4E8E47316B68155AA341B41E /* RootView.swift */,
+				240181CC145EBE59ADC8C084 /* SplashView.swift */,
+				D378319633A1E000AFD7BECD /* Theme.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		38D7206A5CF757F0A071C842 /* Porko */ = {
+			isa = PBXGroup;
+			children = (
+				0231C4B654451192AB635916 /* App */,
+				AADC847D39758B4912D26DD0 /* Assets.xcassets */,
+				9C41187E2B07D86EEBA27AD0 /* Domain */,
+				81107E47D2244C28A0F9286A /* Models */,
+				C10C7B27F0B3B3693EFD36E9 /* Services */,
+				27603EC31BBF13E8A7CA4096 /* ViewModels */,
+				1EE6674375D4ACCAE0C684ED /* Views */,
+				8E2D9C7B09F3EBF96B864D04 /* Info.plist */,
+				0E8E94BAF8051F2BAD46BE5F /* PrivacyInfo.xcprivacy */,
+			);
+			path = Porko;
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F0E85FEBB9C389A50947E2CD /* Porko.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ADCF10F76EBF2A74473E9DC4 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				38D7206A5CF757F0A071C842 /* Porko */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		89987B311626FFBCE0D6285A /* Porko */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7ADE71700E9404B10E13B577 /* Build configuration list for PBXNativeTarget "Porko" */;
+			buildPhases = (
+				1CDF2F71A52B082132B04DFF /* Sources */,
+				CF5BDB0BEAFE176F9629192A /* Frameworks */,
+				C02F1309AF4906C92F1EAD44 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Porko;
+			productName = Porko;
+			productReference = F0E85FEBB9C389A50947E2CD /* Porko.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					89987B311626FFBCE0D6285A = {
+						CreatedOnToolsVersion = 15.0;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 12D04D787E90C9B967248BFD /* Build configuration list for PBXProject "Porko" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				es,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				89987B311626FFBCE0D6285A /* Porko */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C02F1309AF4906C92F1EAD44 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2141C64027A8DD41D6455AA6 /* resource */,
+				5253217AE88E6280A0D810A6 /* resource */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1CDF2F71A52B082132B04DFF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				053381D44B6325EA401573FE /* source */,
+				3ABAE622278479CAF20D410C /* source */,
+				40503C9870AA10FBCBAFB788 /* source */,
+				A3BE01C0EDD3FD084D412918 /* source */,
+				539A771D185AC7AAA084282F /* source */,
+				FAFE60226CF46D660B65ED23 /* source */,
+				54962CE89935361BAB9E28FE /* source */,
+				5ED041EAAD3462D50407A00A /* source */,
+				7ACF8670A287DB42ABB3DC87 /* source */,
+				1FAB464E63BC3A8B75EBAFFE /* source */,
+				83B52D30D5D8870424B14023 /* source */,
+				29101523AF38DC810F6F8E06 /* source */,
+				CD10ABDC599BB781186A03DE /* source */,
+				7D0EB7183B0C64AD5AB89D61 /* source */,
+				10503E8A44FF532D8F86E1A1 /* source */,
+				B2C70967003F88A4D2C348B6 /* source */,
+				D85453FDAEFD8F1BAA2CB9F3 /* source */,
+				F24B084267BC2E5CEAADC627 /* source */,
+				D1FC11BC26960CEB4EA83753 /* source */,
+				96E320376D5D78798B0DE9E9 /* source */,
+				7A7BE51C2FDAB7D01DA156BF /* source */,
+				238BC127329C7D85869B335F /* source */,
+				F375F1F068A13CAA2475E78B /* source */,
+				AD5652DFB3E1B39695C30800 /* source */,
+				2D50FAB5ADBDCC75FA4B63B5 /* source */,
+				EABA3623B80CDC5D1E59BB9B /* source */,
+				F5AE7F148BCF388DB3587226 /* source */,
+				0B3209CCCF3D49358E043483 /* source */,
+				D017227E19986A2EE638D123 /* source */,
+				C902A2BB9397FE28828F1C5D /* source */,
+				539B835A886A4B12DA2A2420 /* source */,
+				8A703267A1B65E89D0346CD8 /* source */,
+				D8D9DA1D1D69690199F61BC5 /* source */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		73BFC4993D558C2844970A56 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3C5BC6FE1E438E679FB7F74F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A45358D7F57D12409C956205 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Porko/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.porko.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		7A3CC3E65B4BE81911CE6871 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Porko/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.porko.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		12D04D787E90C9B967248BFD /* Build configuration list for PBXProject "Porko" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73BFC4993D558C2844970A56 /* Debug */,
+				3C5BC6FE1E438E679FB7F74F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7ADE71700E9404B10E13B577 /* Build configuration list for PBXNativeTarget "Porko" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A45358D7F57D12409C956205 /* Debug */,
+				7A3CC3E65B4BE81911CE6871 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

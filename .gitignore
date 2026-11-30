@@ -1,0 +1,10 @@
+.DS_Store
+DerivedData/
+.derivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.hmap
+.swiftpm/
+.swift-toolchain/
+*.moved-aside
