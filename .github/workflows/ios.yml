@@ -9,20 +9,29 @@ on:
 jobs:
   build:
     name: Compilar para el simulador
-    runs-on: macos-latest
+    runs-on: macos-13
     steps:
       - uses: actions/checkout@v4
       - name: Versión de Xcode
         run: |
-          # Use the runner's default Xcode. Fall back to whichever Xcode is
-          # installed if Xcode.app is not the selected toolchain.
-          if [ -d /Applications/Xcode.app ]; then
-            sudo xcode-select -switch /Applications/Xcode.app
-          else
-            fallback="$(ls -d /Applications/Xcode_*.app 2>/dev/null | sort -V | tail -n 1 || true)"
-            if [ -n "$fallback" ]; then
-              sudo xcode-select -switch "$fallback"
+          # macos-13 is Intel and ships Xcode 15.x. Select the newest installed
+          # Xcode so the iOS 17 SDK is available, and fall back to the default.
+          shopt -s nullglob
+          newest=""
+          newest_ver=""
+          for app in /Applications/Xcode.app /Applications/Xcode_*.app; do
+            [ -d "$app/Contents/Info.plist" ] || [ -f "$app/Contents/Info.plist" ] || continue
+            ver="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$app/Contents/Info.plist" 2>/dev/null || true)"
+            [ -n "$ver" ] || continue
+            if [ -z "$newest_ver" ] || [ "$(printf '%s\n%s\n' "$newest_ver" "$ver" | sort -V | tail -n 1)" = "$ver" ]; then
+              newest="$app"
+              newest_ver="$ver"
             fi
+          done
+          if [ -n "$newest" ]; then
+            sudo xcode-select -switch "$newest"
+          elif [ -d /Applications/Xcode.app ]; then
+            sudo xcode-select -switch /Applications/Xcode.app
           fi
           xcode-select -p
           xcodebuild -version
