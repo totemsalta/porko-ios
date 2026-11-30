@@ -4,15 +4,28 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 jobs:
   build:
     name: Compilar para el simulador
-    runs-on: macos-15
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - name: Versión de Xcode
-        run: xcodebuild -version
+        run: |
+          # Use the runner's default Xcode. Fall back to whichever Xcode is
+          # installed if Xcode.app is not the selected toolchain.
+          if [ -d /Applications/Xcode.app ]; then
+            sudo xcode-select -switch /Applications/Xcode.app
+          else
+            fallback="$(ls -d /Applications/Xcode_*.app 2>/dev/null | sort -V | tail -n 1 || true)"
+            if [ -n "$fallback" ]; then
+              sudo xcode-select -switch "$fallback"
+            fi
+          fi
+          xcode-select -p
+          xcodebuild -version
       - name: Build sin firma
         run: |
           xcodebuild \
