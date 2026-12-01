@@ -9,13 +9,12 @@ on:
 jobs:
   build:
     name: Compilar para el simulador
-    runs-on: macos-13
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - name: Versión de Xcode
         run: |
-          # macos-13 is Intel and ships Xcode 15.x. Select the newest installed
-          # Xcode so the iOS 17 SDK is available, and fall back to the default.
+          # Use the newest Xcode on the runner. Fall back to the image default.
           shopt -s nullglob
           newest=""
           newest_ver=""
